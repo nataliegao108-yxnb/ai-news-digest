@@ -1,0 +1,20 @@
+{
+  "name": "ai-news-digest",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "cron": "tsx src/index.ts --cron"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.90.0",
+    "fast-xml-parser": "^4.4.1",
+    "node-cron": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@types/node-cron": "^3.0.11",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
